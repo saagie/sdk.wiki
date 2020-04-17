@@ -1,4 +1,8 @@
-# `async`/`await`
+# Table Of Content
+
+* [`async`/`await`](#asyncawait-)
+
+# `async`/`await` [🔼](#table-of-content)
 
 `async`/`await` are syntactic sugar for `Promise` to avoid `.then()` chaining hell. Use them most of the time to make your code more readable.
 
