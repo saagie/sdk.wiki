@@ -6,7 +6,7 @@
 
 `async`/`await` are syntactic sugar for `Promise` to avoid `.then()` chaining hell. Use them most of the time to make your code more readable.
 
-*Chaining Hell*
+**Chaining Hell**
 ```js
 function getUser() {
   return fetchUser()
@@ -25,7 +25,7 @@ function getUser() {
 getUser().then((user) => console.log(user));
 ```
 
-*With `async`/`await`*
+**With `async`/`await`**
 ```js
 async function getUser() {
   try {
